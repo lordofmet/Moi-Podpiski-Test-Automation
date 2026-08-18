@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: tests.MoiPodpiskiTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 92.356 s <<< FAILURE! - in tests.MoiPodpiskiTest
+testAddSubscriptionWithNegativePrice_ID3_13_ExpectedToFail(tests.MoiPodpiskiTest)  Time elapsed: 3.438 s  <<< FAILURE!
+org.junit.ComparisonFailure: Subscription with negative price is restricted expected:<[Цена должна быть больше 0]> but was:<[]>
+	at tests.MoiPodpiskiTest.testAddSubscriptionWithNegativePrice_ID3_13_ExpectedToFail(MoiPodpiskiTest.java:37)
+
+testAddSubscriptionWithEmptyCategory_ID5_8_ExpectedToFail(tests.MoiPodpiskiTest)  Time elapsed: 4.675 s  <<< FAILURE!
+java.lang.AssertionError: Subscription with empty category should be restricted to add
+	at tests.MoiPodpiskiTest.testAddSubscriptionWithEmptyCategory_ID5_8_ExpectedToFail(MoiPodpiskiTest.java:259)
+
